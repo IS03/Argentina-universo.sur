@@ -108,7 +108,7 @@ test("HTML con banners directos y picture accesible: sin rótulos visibles, tarj
 test("pauta de noviembre de 2026: cada creatividad en su ubicación contratada, una sola vez", async () => {
   const contratadas = {
     "obras-newbery": ["portada-central", "components/HomeContent.tsx", 800],
-    "genero-violencia": ["portada-lateral-izquierda", "components/HomeContent.tsx", 200],
+    "robo-celulares": ["portada-lateral-izquierda", "components/HomeContent.tsx", 200],
     "obras-hidricas-vertical": ["actividades-antes-explorador", "components/ActividadesContent.tsx", 300],
     "mil-aulas-rosario": ["portada-lateral-derecha", "components/HomeContent.tsx", 600],
     "tercer-carril": ["escapadas-antes-guias", "app/escapadas/page.tsx", 1140],

@@ -7,7 +7,7 @@ import { CAMPANAS, urlAnuncio } from "../../lib/publicidad";
 // Pauta de octubre de 2026. La primera campaña de cada página va antes de «antes»; las rutas sin ids
 // tuvieron campañas hasta septiembre y ya no deben mostrar ninguna.
 const PAGINAS = [
-  { ruta: "/", ids: ["obras-newbery", "genero-violencia", "mil-aulas-rosario"], antes: "#provincias-destacadas", primeraPantalla: true },
+  { ruta: "/", ids: ["obras-newbery", "robo-celulares", "mil-aulas-rosario"], antes: "#provincias-destacadas", primeraPantalla: true },
   { ruta: "/actividades", ids: ["obras-hidricas-vertical"], antes: "#provincia-filtro", primeraPantalla: true },
   { ruta: "/escapadas", ids: ["tercer-carril"], antes: "#guias-escapadas-heading", primeraPantalla: true },
   { ruta: "/provincias", ids: ["objetivo-dengue"], antes: "#region-norte", primeraPantalla: false },
@@ -278,8 +278,8 @@ test("cada creatividad ocupa su ubicación contratada en todos los tamaños de p
       if (!columnas) centrada(jjss, width);
       evidencias.push({ etiqueta, campana: "obras-newbery", ...jjss });
     }
-    if (activa("genero-violencia")) {
-      const apsv = await caja(page, img("genero-violencia"));
+    if (activa("robo-celulares")) {
+      const apsv = await caja(page, img("robo-celulares"));
       expect(apsv.ancho, "APSV conserva 200 × 200 sin estirarse").toBe(200);
       expect(apsv.alto).toBe(200);
       const posicion = await page.locator('[data-espacio-publicitario="portada-lateral-izquierda"]').evaluate(e => getComputedStyle(e).position);
@@ -289,11 +289,11 @@ test("cada creatividad ocupa su ubicación contratada en todos los tamaños de p
         expect(apsv.y).toBeLessThan(destacadas.y);
         // Al desplazar queda fija debajo del encabezado, sin superponerse con él.
         await page.evaluate(y => scrollTo({ top: y, behavior: "instant" }), destacadas.y);
-        const fija = await page.locator(img("genero-violencia")).evaluate(e => e.getBoundingClientRect().top);
+        const fija = await page.locator(img("robo-celulares")).evaluate(e => e.getBoundingClientRect().top);
         expect(Math.abs(fija - ((await encabezado()) + 24))).toBeLessThan(2);
         // Al final de la página se suelta dentro de su columna y no invade el pie.
         await page.evaluate(() => scrollTo({ top: document.documentElement.scrollHeight, behavior: "instant" }));
-        const final = await page.evaluate(() => ({ anuncio: document.querySelector('[data-campana="genero-violencia"]')!.getBoundingClientRect().bottom, pie: document.querySelector("footer")!.getBoundingClientRect().top }));
+        const final = await page.evaluate(() => ({ anuncio: document.querySelector('[data-campana="robo-celulares"]')!.getBoundingClientRect().bottom, pie: document.querySelector("footer")!.getBoundingClientRect().top }));
         expect(final.anuncio).toBeLessThanOrEqual(final.pie);
         await page.evaluate(() => scrollTo({ top: 0, behavior: "instant" }));
       } else {
@@ -302,7 +302,7 @@ test("cada creatividad ocupa su ubicación contratada en todos los tamaños de p
         expect(apsv.abajo).toBeLessThan(regiones.y);
         centrada(apsv, width);
       }
-      evidencias.push({ etiqueta, campana: "genero-violencia", posicion, ...apsv });
+      evidencias.push({ etiqueta, campana: "robo-celulares", posicion, ...apsv });
     }
     if (activa("mil-aulas-rosario")) {
       const aulas = await caja(page, img("mil-aulas-rosario"));

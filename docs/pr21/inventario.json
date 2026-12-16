@@ -40,17 +40,24 @@
     ]
   },
   {
-    "id": "genero-violencia",
+    "id": "robo-celulares",
     "anunciante": "Santa Fe Provincia",
-    "original": "publicidad/GENERO 4_200X200.gif",
+    "original": "publicidad/SF-Provincia_Robo-de-Celulares_BNNR_200x200.gif",
     "formato": "gif",
     "ancho": 200,
     "alto": 200,
-    "bytes": 23415,
-    "sha256": "96147989de135048b13eabb44469c746b1a71e2a11e149ba36dc54fc639db960",
-    "cuadrosOriginales": 2,
+    "bytes": 55485,
+    "sha256": "f08940fbe9e3215926e270c2c37c413592e3b3ddf5142fecae6981ed68a736f8",
+    "cuadrosOriginales": 9,
     "duracionesMs": [
+      100,
       2000,
+      100,
+      1000,
+      2000,
+      100,
+      2000,
+      100,
       2000
     ],
     "repeticiones": 0,
@@ -58,23 +65,23 @@
     "ubicacion": "portada-lateral-izquierda",
     "derivados": [
       {
-        "src": "/publicidad/genero-violencia.gif",
-        "alt": "Santa Fe Provincia. No es un ex intenso. Es violento. Y puede terminar mal. Metete, ella te necesita: llamá al 911.",
+        "src": "/publicidad/robo-celulares.gif",
+        "alt": "Santa Fe Provincia. Recuperar tu celular empieza con tu denuncia. Tumbemos este negocio.",
         "ancho": 200,
         "alto": 200,
         "animada": true,
-        "bytes": 23415,
-        "sha256": "96147989de135048b13eabb44469c746b1a71e2a11e149ba36dc54fc639db960"
+        "bytes": 55485,
+        "sha256": "f08940fbe9e3215926e270c2c37c413592e3b3ddf5142fecae6981ed68a736f8"
       },
       {
-        "src": "/publicidad/genero-violencia-1.webp",
+        "src": "/publicidad/robo-celulares-4.webp",
         "ancho": 200,
         "alto": 200,
-        "fotograma": 1,
-        "alt": "Metete, ella te necesita. Llamá al 911. Santa Fe Provincia.",
+        "fotograma": 4,
+        "alt": "Empieza con tu denuncia. Tumbemos este negocio. Santa Fe Provincia.",
         "animada": false,
-        "bytes": 5166,
-        "sha256": "b15fca09b03167bdc08ee02984cb642941a7d5c6087cbd11f8ef8a1ec6fb0398"
+        "bytes": 10170,
+        "sha256": "f1779148d21e76abb77aba4f57a6cd7985328039b2827c8f1ec6e999e63ed678"
       }
     ]
   },

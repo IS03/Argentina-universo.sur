@@ -80,24 +80,24 @@ export const CAMPANAS: readonly AnuncioDirecto[] = [
     }
   },
   {
-    "id": "genero-violencia",
+    "id": "robo-celulares",
     "anunciante": "Santa Fe Provincia",
-    "original": "publicidad/GENERO 4_200X200.gif",
+    "original": "publicidad/SF-Provincia_Robo-de-Celulares_BNNR_200x200.gif",
     "ubicacion": "portada-lateral-izquierda",
     "activa": true,
     "anchoMaximo": 200,
     "imagen": {
-      "src": "/publicidad/genero-violencia.gif",
-      "alt": "Santa Fe Provincia. No es un ex intenso. Es violento. Y puede terminar mal. Metete, ella te necesita: llamá al 911.",
+      "src": "/publicidad/robo-celulares.gif",
+      "alt": "Santa Fe Provincia. Recuperar tu celular empieza con tu denuncia. Tumbemos este negocio.",
       "ancho": 200,
       "alto": 200
     },
     "movimientoReducido": {
-      "src": "/publicidad/genero-violencia-1.webp",
+      "src": "/publicidad/robo-celulares-4.webp",
       "ancho": 200,
       "alto": 200,
-      "fotograma": 1,
-      "alt": "Metete, ella te necesita. Llamá al 911. Santa Fe Provincia."
+      "fotograma": 4,
+      "alt": "Empieza con tu denuncia. Tumbemos este negocio. Santa Fe Provincia."
     }
   },
   {
